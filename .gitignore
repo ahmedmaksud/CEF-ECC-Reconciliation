@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+AGENTS.md
+.claude/
+paper/
+.venv/
+venv/
+env/
+results/run_*.log
+
+# large base CEF y-data: commit the compressed .npz, ignore the raw .npy
+results/myYdata.npy
+results/myYprimedata.npy
