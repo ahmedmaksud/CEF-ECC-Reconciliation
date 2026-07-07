@@ -2,8 +2,6 @@ __pycache__/
 *.pyc
 *.pyo
 .DS_Store
-AGENTS.md
-.claude/
 paper/
 .venv/
 venv/
