@@ -81,7 +81,7 @@ Gray coding limits a one-level quantizer slip to a single bit error.
 4. **Decode (Bob).** Bob appends Alice's parity to his own $k$ data symbols and runs Reed-Solomon decoding (syndrome computation, Berlekamp-Massey error locator, Chien search, Forney values), correcting up to $t=\lfloor (n-k)/2\rfloor$ symbol errors and recovering Alice's block.
 Blocks with more than $t$ errors are dropped; the recovered fraction is $\eta$.
 5. **Key confirmation (hash).** The reconciled keys are hashed with SHA-512; matching digests at Alice and Bob confirm the keys agree, and any residual mismatch avalanches to about half the bits.
-Removing the $n-k$ leaked parity symbols per block ($\ge H(A|B)$) would require a privacy-amplification step that hashes the key down by that amount; it is not performed here.
+Removing the $`n-k`$ leaked parity symbols per block ($`\ge H(A|B)`$) would require a privacy-amplification step that hashes the key down by that amount; it is not performed here.
 6. **Key confirmation (cipher).** Alice encrypts under her reconciled key with AES-256 in EAX mode and Bob decrypts under his; the authentication tag verifies only if the two keys are identical, so the verification rate is the operational key-agreement rate.
 
 ---
